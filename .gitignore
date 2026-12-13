@@ -1,0 +1,5 @@
+build/
+*.apk
+*.jks
+android.jar
+res/drawable-nodpi/
